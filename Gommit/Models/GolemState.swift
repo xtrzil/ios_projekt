@@ -16,7 +16,7 @@ enum GolemMood: String, Codable, CaseIterable {
         case .excited: return "🤩"
         }
     }
-
+//
     var message: String {
         switch self {
         case .happy:
