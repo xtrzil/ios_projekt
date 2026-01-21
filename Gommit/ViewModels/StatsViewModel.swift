@@ -97,5 +97,8 @@ final class StatsViewModel: ObservableObject {
     var maxWeeklyContribution4: Int {
         weeklyContributions.map { $0.contributionCount }.max() ?? 1
     }
+    var maxWeeklyContribution5: Int {
+        weeklyContributions.map { $0.contributionCount }.max() ?? 1
+    }
     
 }
