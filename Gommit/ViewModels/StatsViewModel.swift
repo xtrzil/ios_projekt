@@ -22,7 +22,7 @@ final class StatsViewModel: ObservableObject {
     init() {
         loadCachedStats()
     }
-
+//test
     private func loadCachedStats() {
         stats = coreDataManager.fetchStats()
     }
