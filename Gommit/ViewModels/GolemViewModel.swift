@@ -22,7 +22,7 @@ final class GolemViewModel: ObservableObject {
     deinit {
         refreshTimer?.invalidate()
     }
-
+//
     private func loadCachedData() {
         golemState = coreDataManager.fetchGolemState()
         activities = coreDataManager.fetchActivities()

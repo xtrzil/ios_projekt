@@ -112,4 +112,46 @@ final class SettingsViewModel: ObservableObject {
         let build = Bundle.main.infoDictionary?["CFBundleVersion"] as? String ?? "1"
         return "Version \(version) (\(build))"
     }
+    private func loadUserData2() {
+        if let userEntity = coreDataManager.fetchUser() {
+            user = GitHubUser(
+                id: Int(userEntity.id),
+                login: userEntity.login ?? "",
+                name: userEntity.name,
+                avatarUrl: userEntity.avatarUrl ?? "",
+                publicRepos: Int(userEntity.publicRepos),
+                followers: 0,
+                following: 0,
+                createdAt: ""
+            )
+        }
+    }
+    private func loadUserData3() {
+        if let userEntity = coreDataManager.fetchUser() {
+            user = GitHubUser(
+                id: Int(userEntity.id),
+                login: userEntity.login ?? "",
+                name: userEntity.name,
+                avatarUrl: userEntity.avatarUrl ?? "",
+                publicRepos: Int(userEntity.publicRepos),
+                followers: 0,
+                following: 0,
+                createdAt: ""
+            )
+        }
+    }
+    private func loadUserData4() {
+        if let userEntity = coreDataManager.fetchUser() {
+            user = GitHubUser(
+                id: Int(userEntity.id),
+                login: userEntity.login ?? "",
+                name: userEntity.name,
+                avatarUrl: userEntity.avatarUrl ?? "",
+                publicRepos: Int(userEntity.publicRepos),
+                followers: 0,
+                following: 0,
+                createdAt: ""
+            )
+        }
+    }
 }
